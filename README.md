@@ -3,7 +3,7 @@
 Unofficial fan-made search tool for the foods of *Dragon Quest of the Stars* (星のドラゴンクエスト).
 Tick one or more effects, press **Search**, and see which foods (and combo sets) have all of them — including which foods each combo set needs.
 
-Languages: English, Español, Français, 日本語 (switch at the top of the page, or add `?lang=fr` / `?lang=ja` / `?lang=es` to the link).
+Languages: English, Français, 日本語 (switch at the top of the page, or add `?lang=fr` / `?lang=ja` to the link).
 
 Open it: the GitHub Pages link of this repository.
 
