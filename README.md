@@ -17,5 +17,5 @@ Made for **DQS REVIVAL**, the community where *Dragon Quest of the Stars* can be
 
 
 - Data: game8.jp (星ドラ wiki), read from web.archive.org copies, since game8's pages are offline. The Japanese service ended on 31 Oct 2025.
-- Food names in English are mostly fan translations (marked ⚠ on the page).
+- English food names (✔ EN) and prices come from in-game screenshots of the English version (Moga-Eats and Prize Exchange). Combo-set names and a few event foods are fan translations (⚠).
 - Not affiliated with Square Enix or game8. Dragon Quest, its icons and names © Square Enix. Icons and data belong to their owners; this page is a non-commercial fan reference.
